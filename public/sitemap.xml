@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://rareandreal.com/</loc><priority>1.0</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://rareandreal.com/shop</loc><priority>0.9</priority><changefreq>daily</changefreq></url>
+  <url><loc>https://rareandreal.com/product/verdant-renewal-serum</loc><priority>0.8</priority></url>
+  <url><loc>https://rareandreal.com/product/cloud-restoration-cream</loc><priority>0.8</priority></url>
+  <url><loc>https://rareandreal.com/product/midnight-recovery-oil</loc><priority>0.8</priority></url>
+  <url><loc>https://rareandreal.com/product/mineral-milk-cleanser</loc><priority>0.8</priority></url>
+  <url><loc>https://rareandreal.com/product/living-water-essence</loc><priority>0.8</priority></url>
+  <url><loc>https://rareandreal.com/faq</loc><priority>0.5</priority></url>
+</urlset>
